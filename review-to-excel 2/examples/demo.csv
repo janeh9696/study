@@ -1,0 +1,14 @@
+cluster_id,原始题名,中文题名,翻译状态,数据库来源,医学规则,排序分,核心,专项,已初评,风险
+DEMO-01,Target A in condition B,疾病B中的靶点A,合成示例,MockDB,直接干预命中,0.85,1,,,
+DEMO-02,Mechanism A,机制A,合成示例,MockDB,特异机制命中,0.95,,,,
+DEMO-03,Cell response B,细胞应答B,合成示例,MockDB,细胞及疾病命中,0.80,,,,
+DEMO-04,,,缺题名,MockDB,原题缺失,,,1,,
+DEMO-05,Unrelated topic,,,MockDB,无概念命中,0,,,,
+DEMO-06,Prior assessment,,,MockDB,已有初评,,,,1,
+DEMO-07,Indirect evidence,,,MockDB,间接证据,0.1,,,,
+DEMO-08,Alternative pathway,,,MockDB,外围途径,0.2,,,,
+DEMO-09,Other topic,,,MockDB,低匹配,0.15,,,,
+DEMO-10,Unclear context,语境不清,合成示例,MockDB,缩写歧义,0.25,,,,1
+DEMO-11,Background article,,,MockDB,背景文献,0.05,,,,
+DEMO-12,Secondary endpoint,,,MockDB,次要结局,0.3,,,,
+DEMO-13,Context B,,,MockDB,单一概念,0.35,,,,

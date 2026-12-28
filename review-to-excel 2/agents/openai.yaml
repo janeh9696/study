@@ -1,0 +1,4 @@
+interface:
+  display_name: "综述检索与文献分级 Excel"
+  short_description: "从关键词到四库试检、正式检索、去重和六组中英题名文献总表"
+  default_prompt: "使用 $review-to-excel 按以下关键词自动完成四库综述检索并交付分级 Excel。"
